@@ -29,8 +29,8 @@ export function Header() {
   const isDark = mounted ? resolvedTheme !== 'light' : true;
 
   const links = [
-    { href: '#capabilities', label: t('capabilities') },
     { href: '#projects', label: t('projects') },
+    { href: '#capabilities', label: t('capabilities') },
     { href: '#experience', label: t('experience') },
     { href: '#skills', label: t('skillsEducation') },
     { href: '#contact', label: t('contact') },
@@ -131,7 +131,7 @@ export function Header() {
               </a>
             </li>
           ))}
-          <li>
+          <li className='mobile-menu__resume'>
             <ResumeButton onNavigate={() => setMenuOpen(false)}>
               {t('resume')}
             </ResumeButton>

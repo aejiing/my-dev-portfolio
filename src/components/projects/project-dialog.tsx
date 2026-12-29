@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
 import { useTranslations } from 'next-intl';
-import { X } from 'lucide-react';
+import { Plus, X } from 'lucide-react';
 import { GalleryCarousel, type GalleryImage } from './gallery-carousel';
 import { AuthCompare } from '@/components/viz/auth-compare';
 import { MetricChips, TestBoard } from '@/components/viz/test-board';
@@ -22,11 +22,12 @@ type ProjectDetail = {
   gallery?: GalleryImage[];
   detail: {
     overview: string;
+    metrics: { value: string; label: string }[];
     tasks: string[];
-    achievements?: string[];
+    moreTasks: string[];
     problemSolving?: {
       problem: string;
-      analysis: string;
+      analysis?: string;
       solution: string;
       result: string;
     };
@@ -84,7 +85,9 @@ export function ProjectDialog() {
     if (!open || !active || !pendingSection.current) return;
     const id = `${active}-${pendingSection.current}`;
     const timer = window.setTimeout(() => {
-      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document
+        .getElementById(id)
+        ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       pendingSection.current = undefined;
     }, 420);
     return () => window.clearTimeout(timer);
@@ -104,6 +107,7 @@ export function ProjectDialog() {
   ) as ProjectDetail;
   const solving = project.detail.problemSolving;
   const images = project.gallery ?? [];
+  const { metrics, moreTasks } = project.detail;
 
   return (
     <Dialog.Root open={open} onOpenChange={(next) => !next && close()}>
@@ -126,10 +130,21 @@ export function ProjectDialog() {
           </div>
 
           <div className='dialog__scroll'>
-            <Dialog.Title className='dialog__title'>{project.title}</Dialog.Title>
+            <Dialog.Title className='dialog__title'>
+              {project.title}
+            </Dialog.Title>
             <p id={`${active}-desc`} className='dialog__desc'>
               {project.description}
             </p>
+
+            <ul className='key-figures' aria-label={modal('metrics')}>
+              {metrics.map((metric) => (
+                <li key={metric.label}>
+                  <strong>{metric.value}</strong>
+                  <span>{metric.label}</span>
+                </li>
+              ))}
+            </ul>
 
             <dl className='facts'>
               <div>
@@ -148,18 +163,12 @@ export function ProjectDialog() {
               )}
             </dl>
 
-            <div className='dialog__tech'>
-              <span className='dialog__tech-label'>{labels('tech')}</span>
-              <ul className='chips-list'>
-                {project.tech.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
-
-            <section className='block' aria-labelledby={`${active}-overview-title`}>
+            <section
+              className='block'
+              aria-labelledby={`${active}-overview-title`}
+            >
               <h3 id={`${active}-overview-title`} className='block__title'>
-                {modal('overview')}
+                {modal('myRole')}
               </h3>
               <p className='prose'>{project.detail.overview}</p>
             </section>
@@ -179,18 +188,12 @@ export function ProjectDialog() {
                     <dd>{solving.problem}</dd>
                   </div>
                   <div className='solving__row'>
-                    <dt className='solving__key'>{modal('analysis')}</dt>
-                    <dd>{solving.analysis}</dd>
-                  </div>
-                  <div className='solving__row'>
                     <dt className='solving__key'>{modal('solution')}</dt>
                     <dd>{solving.solution}</dd>
                   </div>
                   <div className='solving__row solving__row--result on-field'>
                     <dt className='solving__key'>{modal('result')}</dt>
-                    <dd>
-                      {solving.result}
-                    </dd>
+                    <dd>{solving.result}</dd>
                   </div>
                 </dl>
                 {active === 'hospin' && <AuthCompare />}
@@ -207,7 +210,6 @@ export function ProjectDialog() {
                   {tests('title')}
                 </h3>
                 <TestBoard revealed />
-                <MetricChips revealed />
               </section>
             )}
 
@@ -225,19 +227,6 @@ export function ProjectDialog() {
                 ))}
               </ul>
             </section>
-
-            {project.detail.achievements && (
-              <section className='block' aria-labelledby={`${active}-achievements-title`}>
-                <h3 id={`${active}-achievements-title`} className='block__title'>
-                  {modal('achievements')}
-                </h3>
-                <ul className='tasks'>
-                  {project.detail.achievements.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </section>
-            )}
 
             {project.video && (
               <section
@@ -283,6 +272,36 @@ export function ProjectDialog() {
                 />
               </section>
             )}
+
+            <details key={active} className='more'>
+              <summary className='more__toggle'>
+                {modal('more')}
+                <Plus aria-hidden />
+              </summary>
+              {solving?.analysis && (
+                <section className='block'>
+                  <h3 className='block__title'>{modal('analysis')}</h3>
+                  <p className='prose'>{solving.analysis}</p>
+                </section>
+              )}
+              <section className='block'>
+                <h3 className='block__title'>{modal('moreTasks')}</h3>
+                <ul className='tasks'>
+                  {moreTasks.map((task) => (
+                    <li key={task}>{task}</li>
+                  ))}
+                </ul>
+              </section>
+              {active === 'olive_you' && <MetricChips revealed />}
+              <div className='dialog__tech'>
+                <span className='dialog__tech-label'>{labels('tech')}</span>
+                <ul className='chips-list'>
+                  {project.tech.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            </details>
 
             {(project.demo || project.github) && (
               <p className='block dialog__links'>

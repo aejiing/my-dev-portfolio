@@ -31,10 +31,10 @@ Spring Boot로 안정적인 API를 만들고, LLM을 서비스 기능으로 연�
 
 ## 구성
 
-- **Hero** — 이름, 직무(Backend Developer × LLM), 소개, 이력서·GitHub·Email
+- **Hero** — 이름, 직무(AI Service Developer × Backend), 소개, 핵심 수치 4개, GitHub·블로그·Email
 - **핵심 역량** — 백엔드 API 설계·배포, 요청 흐름 분석·문제 해결, LLM 기능 연동, 실사용자 서비스·운영
 - **개발 방식** — 문제를 대하는 방식 두 가지
-- **프로젝트** — HOSPIN, OLIVE YOU, Git 네비게이터, BUSMATE
+- **프로젝트** — Git 네비게이터, HOSPIN, BUSMATE, OLIVE YOU
 - **사이드 프로젝트** — 축제 성격유형 추천 웹 서비스
 - **경험** — NVIDIA AI CAMPUS (AI코어 엔지니어 AX과정, 진행 중), 4년간의 공과대학 학생회 활동
 - **기술 · 학력 · 자격** — 기술 스택, 전공과 수강 과목(과목 보기), 자격증
@@ -62,7 +62,7 @@ Spring Boot로 안정적인 API를 만들고, LLM을 서비스 기능으로 연�
 
 ### 축제 성격유형 추천 웹 서비스 — 사이드 프로젝트
 
-- 학교 축제 부스용 체험형 웹 서비스, QR 배포로 축제 기간 300명 이상 참여
+- 학교 축제 부스용 체험형 웹 서비스, QR 배포로 축제 현장에서 약 300명 이용 (추정)
 - 8문항 · 4지선다로 16가지 유형 계산, 점수 계산 로직 분리와 회귀 테스트
 
 ## 기술 스택
@@ -81,8 +81,8 @@ Spring Boot로 안정적인 API를 만들고, LLM을 서비스 기능으로 연�
 
 ## 이력서
 
-이력서 PDF는 현재 준비 중입니다. 버튼을 누르면 안내 문구가 뜹니다.
-파일을 `public/resume/yejin-chu-resume.pdf`에 넣고 `src/lib/site.ts`의 `RESUME_AVAILABLE`을 `true`로 바꾸면 다운로드가 동작합니다.
+이력서 PDF는 현재 준비 중이라 버튼을 숨겨 두었습니다.
+파일을 `public/resume/yejin-chu-resume.pdf`에 넣고 `src/lib/site.ts`의 `RESUME_AVAILABLE`을 `true`로 바꾸면 버튼이 다시 나타납니다.
 
 ## 출처
 
@@ -99,5 +99,5 @@ pnpm build     # 배포용 빌드
 ## Contact
 
 - Email: chuyejin403@gmail.com
-- GitHub: https://github.com/chuyejinn
+- GitHub: https://github.com/aejiing
 - Portfolio: https://my-dev-portfolio-one-omega.vercel.app

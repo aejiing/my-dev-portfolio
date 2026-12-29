@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Yejin Chu | Backend Developer",
+    "title": "Yejin Chu | AI Service Developer",
     "titleTemplate": "%s | Yejin Chu",
-    "description": "Portfolio of Yejin Chu, a backend developer who builds reliable APIs with Spring Boot and turns LLMs into real service features.",
-    "shortDescription": "Portfolio of backend developer Yejin Chu",
+    "description": "Portfolio of Yejin Chu, an AI service developer who builds on Java and Spring backend experience to put generative AI into real services, from development to deployment.",
+    "shortDescription": "Portfolio of AI service developer Yejin Chu",
     "siteName": "Yejin Chu Portfolio",
     "author": "Yejin Chu",
     "keywords": [
+      "AI Service Developer",
       "Backend Developer",
       "Backend Engineer",
       "Java",
@@ -39,112 +40,46 @@
     "menu": "Menu",
     "darkMode": "Switch to dark mode",
     "lightMode": "Switch to light mode",
-    "capabilities": "Strengths",
-    "resumeMissing": "No résumé file is available to download right now."
+    "capabilities": "Strengths"
   },
   "hero": {
     "name": "Yejin Chu",
-    "role": "Backend Developer × LLM",
-    "description": "I follow how a service flows and fix problems at the root.\nI build reliable APIs with Spring Boot and turn LLMs into real features.",
+    "role": "AI Service Developer × Backend",
+    "description": "I build on Java and Spring backend experience,\nturn generative AI into real service features,\nand take them from code to deployment.",
     "company": "",
     "viewGithub": "GitHub",
     "sendEmail": "Email",
     "emailCopied": "Email address copied · {email}",
     "stats": [
       {
-        "value": "3",
-        "label": "Projects",
-        "detail": "HOSPIN · OLIVE YOU · Festival MBTI"
+        "value": "111",
+        "label": "automated tests passing",
+        "detail": "Git Navigator",
+        "target": "git_navigator"
       },
       {
-        "value": "300+",
-        "label": "Real users",
-        "detail": "Festival web app participants"
-      },
-      {
-        "value": "Solo",
-        "label": "HOSPIN backend",
-        "detail": "From data design to AWS deployment"
-      },
-      {
-        "value": "4 yrs",
-        "label": "Student council",
-        "detail": "From deputy manager to president"
-      }
-    ],
-    "downloadResume": "Download résumé",
-    "flowTitle": "HOSPIN backend, from design to deployment",
-    "flowSource": "HOSPIN · 2025.03–2025.11",
-    "flow": [
-      {
-        "label": "Data design",
-        "value": "MySQL·JPA",
-        "note": "Users, bookings, medical records",
+        "value": "1 → 0",
+        "label": "user DB lookups per request",
+        "detail": "HOSPIN · auth filter",
         "target": "hospin"
       },
       {
-        "label": "REST API",
-        "value": "8 controllers",
-        "note": "Auth, booking, records, recommendation",
-        "target": "hospin-gallery"
+        "value": "2GB+ → 180MB",
+        "label": "server memory (approx.)",
+        "detail": "BUSMATE",
+        "target": "busmate"
       },
       {
-        "label": "JWT auth",
-        "value": "Token only",
-        "note": "Removed the filter's user DB lookup",
-        "target": "hospin-solving"
-      },
-      {
-        "label": "Booking & records",
-        "value": "Create·Read·Cancel",
-        "note": "Patients matched by name and phone",
-        "target": "hospin-tasks"
-      },
-      {
-        "label": "Deployment",
-        "value": "EC2·RDS",
-        "note": "Running on AWS",
-        "target": "hospin-tasks"
+        "value": "~300",
+        "label": "festival users (estimate)",
+        "detail": "Festival web app",
+        "target": "festival-test"
       }
     ],
-    "core": {
-      "title": "Core strengths",
-      "hint": "Select one to see the proof",
-      "rows": [
-        {
-          "title": "Backend API design & deployment",
-          "value": "Solo",
-          "unit": "from design to deployment",
-          "source": "HOSPIN",
-          "desc": "Sole owner of the backend: data design, login, booking and recommendation APIs, and deployment on AWS EC2·RDS.",
-          "target": "hospin"
-        },
-        {
-          "title": "Request-flow analysis & problem solving",
-          "value": "Log tracing",
-          "unit": "from auth to booking",
-          "source": "HOSPIN",
-          "desc": "Followed the logs from the auth filter to booking and removed a user DB lookup repeated on every request.",
-          "target": "hospin-solving"
-        },
-        {
-          "title": "LLM feature integration",
-          "value": "10/10",
-          "unit": "weather-condition tests matched",
-          "source": "OLIVE YOU",
-          "desc": "Connected free-text locations to weather and air-quality API calls with OpenAI Tool Calling.",
-          "target": "olive_you"
-        },
-        {
-          "title": "Running a service for real users",
-          "value": "300+",
-          "unit": "participants",
-          "source": "Festival web app",
-          "desc": "Planned, built, shipped by QR code and ran it on site on my own.",
-          "target": "festival-test"
-        }
-      ]
-    }
+    "downloadResume": "Download résumé",
+    "viewProjects": "View projects",
+    "viewBlog": "Blog",
+    "statsLabel": "Key figures"
   },
   "about": {
     "title": "About",
@@ -183,7 +118,7 @@
         "description": "Turned ideas into service structures and features, and built them myself",
         "metrics": [
           "Agreed on a shared JSON format first to integrate modules in a 4-person team project",
-          "Planned and built a web service for the student festival, shared via QR, with 300+ participants"
+          "Planned and built a web service for the student festival, shared via QR, with about 300 users (estimate)"
         ]
       }
     },
@@ -206,7 +141,7 @@
           "description": "I don't stop at building each feature on its own; I make sure they work together naturally within the service.",
           "examples": [
             "Implement features with both the backend API and data structure in mind",
-            "Verify real behavior through frontend integration and in the deployed environment"
+            "Use the deployed service myself to check how it really behaves"
           ],
           "images": []
         }
@@ -262,12 +197,7 @@
       "period": "Completing 2027.04",
       "desc": "Adding AI on top of my backend experience — learning to turn LLMs into working service features.",
       "studyLabel": "Learning",
-      "study": [
-        "LLM",
-        "AI Agent",
-        "Computer Vision",
-        "RAG"
-      ],
+      "study": ["LLM", "AI Agent", "Computer Vision", "RAG"],
       "outputLabel": "Output",
       "output": "OLIVE YOU team project (4 people · 3 days)",
       "outputTarget": "olive_you"
@@ -278,7 +208,7 @@
     "viewMore": "View details",
     "modal": {
       "overview": "Overview",
-      "tasks": "Key Work",
+      "tasks": "Key work",
       "techStack": "Tech Stack",
       "achievements": "Results",
       "problemSolving": "Problem Solving",
@@ -287,134 +217,13 @@
       "solution": "Solution",
       "result": "Result",
       "viewGithub": "View project on GitHub",
-      "viewDemo": "Open the live service"
+      "viewDemo": "Open the live service",
+      "metrics": "Key figures",
+      "myRole": "My role",
+      "more": "Read more",
+      "moreTasks": "Other work"
     },
     "items": {
-      "hospin": {
-        "title": "HOSPIN",
-        "description": "A medical web service that recommends the right department based on symptoms and connects users to hospital reservations",
-        "role": "Sole backend developer",
-        "period": "2025.03 - 2025.11",
-        "teamSize": "Team project",
-        "tech": [
-          "Java 17",
-          "Spring Boot 3",
-          "JPA",
-          "MySQL",
-          "JWT",
-          "Swagger",
-          "AWS EC2",
-          "AWS RDS"
-        ],
-        "achievements": [
-          "Sole backend developer, from data design to AWS deployment",
-          "Traced the request flow through logs and removed a repeated DB lookup in the auth filter"
-        ],
-        "detail": {
-          "overview": "A medical web service that recommends the right department from a user's symptoms and carries them through to a hospital reservation.\n\nAs the sole backend developer, I handled everything from data modeling to REST APIs, JWT login, the reservation feature, and AWS deployment.",
-          "tasks": [
-            "JWT login with BCrypt password hashing, and an approval step that blocks admins from logging in until approved",
-            "Creating, viewing, and canceling reservations, finding patients by name and phone or registering them if new",
-            "Creating, viewing, editing, and deleting medical records, plus doctor and department lookup",
-            "Rule-based department recommendations, with symptom-to-department links kept in a database table",
-            "REST API design and Swagger documentation",
-            "Deployed the service on AWS EC2 and RDS"
-          ],
-          "problemSolving": {
-            "problem": "Login worked, but requests were blocked where the token was checked for permissions, so they never reached the reservation and medical record features.",
-            "analysis": "I logged and followed each step from the authentication filter through the permission check to reservation handling. The token already carried the email and role, yet the filter fetched the user from the database again on every request.",
-            "solution": "I changed the filter to rely only on what the token carries. I also separated reservations from login, redesigning them to find a patient by name and phone number or register a new one.",
-            "result": "The repeated DB lookup in the auth filter is gone, and the reservation API goes from identifying the patient to saving the booking in one flow, logged in or not."
-          }
-        },
-        "github": "https://github.com/chuyejinn",
-        "images": [
-          "/images/projects/hospin/reservation.png",
-          "/images/projects/hospin/recommend.png",
-          "/images/projects/hospin/swagger.png",
-          "/images/projects/hospin/recommend-api.png"
-        ],
-        "gallery": [
-          {
-            "src": "/images/projects/hospin/recommend.png",
-            "alt": "Service screen where choosing symptoms shows a recommended department and a booking button",
-            "caption": "Service screen · from recommendation to booking"
-          },
-          {
-            "src": "/images/projects/hospin/recommend-api.png",
-            "alt": "Swagger run of /ai/recommend sending a symptom list and receiving a recommended department",
-            "caption": "/ai/recommend · recommends a department from symptoms"
-          },
-          {
-            "src": "/images/projects/hospin/reservation.png",
-            "alt": "Online booking screen with a calendar for picking a visit time",
-            "caption": "Service screen · step-by-step online booking"
-          },
-          {
-            "src": "/images/projects/hospin/swagger.png",
-            "alt": "HOSPIN Swagger docs listing APIs by controller: reservations, medical records, auth, AI recommendation, admin",
-            "caption": "Swagger docs · REST APIs grouped by controller"
-          }
-        ],
-        "keyFigure": "Design → Deploy",
-        "keyLabel": "Sole backend developer"
-      },
-      "olive_you": {
-        "title": "OLIVE YOU",
-        "description": "An AI beauty healthcare service that analyzes 7 days of skin logs, today's face photo, and the weather to recommend a personalized skincare routine and ingredients",
-        "role": "Skin, weather & routine modules · Mobile UI design",
-        "period": "2026.11 · 3 days",
-        "teamSize": "Team project · 4 people · AI Core Engineer AX course",
-        "tech": [
-          "Python",
-          "OpenAI API",
-          "Gradio",
-          "Open-Meteo API",
-          "REST API"
-        ],
-        "achievements": [
-          "Connected free-text location input to weather and air quality API calls with OpenAI Tool Calling",
-          "Routine decisions matched in all 10 weather conditions; passed personal-pattern integration checks"
-        ],
-        "detail": {
-          "overview": "An AI beauty care service that analyzes a 7-day skin log, today's face photo, and the weather to report a daily skincare routine with recommended and cautionary ingredients. Built in 3 days by a 4-person team in the AI Core Engineer AX course.\n\nI handled face photo analysis, weather lookup with LLM Tool Calling, the routine decision rules, and the mobile UI design.\n\nSplitting the work four ways, we agreed on shared functions and a JSON format first, and that agreement became what held the modules together.",
-          "tasks": [
-            "Used OpenAI Tool Calling (gpt-4.1-mini) to turn a free-text location into coordinates and call the weather function",
-            "Locked model output to a well-formed function call with a strict function schema and forced tool choice",
-            "Integrated the Open-Meteo weather and air quality APIs (temperature, humidity, UV, fine dust)",
-            "Integrated a skin analysis API (skinID) and wrote rules that turn 7 skin metrics into symptoms",
-            "Built routine decision logic combining symptoms, weather thresholds, and 7-day personal patterns, with reasons for each recommendation",
-            "Routine decision tests matched in all 10 weather conditions; passed 7-day personal-pattern integration checks",
-            "Designed the mobile-responsive Gradio screens and applied the final UI (Home, Report, 7-Day Log, My Vanity)",
-            "Developed modules independently against a shared JSON contract and mock data, then connected them with integration tests"
-          ]
-        },
-        "github": "https://github.com/chuyejinn/olive_you",
-        "images": [
-          "/images/projects/olive_you/architecture.png",
-          "/images/projects/olive_you/user-flow.png",
-          "/images/projects/olive_you/app-screens-mobile.png"
-        ],
-        "keyFigure": "10/10",
-        "keyLabel": "Weather-condition routine tests matched",
-        "gallery": [
-          {
-            "src": "/images/projects/olive_you/architecture.png",
-            "alt": "OLIVE YOU system architecture: input, analyze, decide, output, with my parts — skin analysis, weather via Tool Calling, routine decision, mobile screens",
-            "caption": "System architecture · input → analyze → decide → output, orange = my parts"
-          },
-          {
-            "src": "/images/projects/olive_you/user-flow.png",
-            "alt": "OLIVE YOU user flow in five steps: photo and location input, skin and weather analysis, 7-day pattern analysis, routine decision, report",
-            "caption": "User flow · five steps from input to the daily report"
-          },
-          {
-            "src": "/images/projects/olive_you/app-screens-mobile.png",
-            "alt": "OLIVE YOU app on four phone screens: home skin environment, skin report, daily routine, 7-day log",
-            "caption": "App screens · home, skin report, daily routine, 7-day log"
-          }
-        ]
-      },
       "git_navigator": {
         "title": "Git Navigator",
         "description": "A web service and VS Code extension for Git beginners: pick what you want to do, follow the commands step by step, and ask an AI when you get stuck",
@@ -437,27 +246,41 @@
           "111 automated feature and security tests passing with Vitest, with tests and builds run on every PR via GitHub Actions"
         ],
         "detail": {
-          "overview": "Students learn Git in class, then freeze at \"what do I type now?\" when submitting an assignment. Git Navigator starts from the situation: pick one of 8 goals and it walks you through the commands in plain language, and an AI that knows your current step answers when you get stuck.\n\nI handled everything from the PRD and spec to the serverless API, the usage-limit database design, the VS Code extension and deployment, pair programming with Claude. I made the decisions, and AI-written code was merged only after passing tests and CI.",
+          "overview": "I handled planning, the serverless API, the usage-limit database, the VS Code extension and deployment. I paired with Claude, made the decisions myself, and merged only code that passed tests and CI.",
           "tasks": [
-            "Situation search that takes a pasted error message, step-by-step guides for 8 situations, and 8 term comparisons with O/X quizzes, all explained through one \"group report\" analogy",
-            "Destructive commands carry a red warning and a second confirmation; commands and explanations sit in separate boxes to prevent copy mistakes",
-            "Wrapped OpenAI calls in a Vercel serverless function (/api/ask) so API keys live only on the server",
             "Cost defense: a Supabase function counts and reserves quota before OpenAI is called (per device, login, IP, and service-wide daily and monthly caps)",
-            "Fail closed when the database or keys cannot be verified; logs store only hashed IPs and device IDs",
             "Lightweight RAG that attaches the 3 most similar site guides by word-overlap scoring, keeping answers grounded",
-            "VS Code extension: reads branch, changes, ahead/behind and conflicts through the built-in Git API and recommends the next step via a tested pure function",
-            "Extension security: GitHub tokens go only to the official server, and the terminal receives only the exact guided command, with Enter left to the user",
-            "GitHub OAuth sign-in with signed cookies; the website and extension share the same JSON content",
-            "Walked through every flow in a practice repo and fixed what tripped me up (silent-success notes, sample commit hashes, exiting vim)"
+            "VS Code extension: reads the folder's Git state and recommends the next step",
+            "GitHub OAuth sign-in, API keys kept on the server only, and questions blocked when checks fail (fail closed)"
           ],
           "problemSolving": {
-            "problem": "Counting daily AI questions by IP meant people on the same Wi-Fi, like a campus network, shared one quota and blocked each other.",
+            "problem": "Counting AI questions by IP made people on the same Wi-Fi block each other.",
             "analysis": "I found it while using the service myself: an IP identifies a network, not a person. But dropping the IP limit would remove the guard against runaway cost.",
-            "solution": "Each browser and extension gets a random device ID so limits are counted per person, with IP kept as a broad safety net. Signed-in users get a higher per-account limit, and a separate service-wide cap sits on top.",
-            "result": "Shared Wi-Fi users no longer block each other, and a service-wide cap of 100 questions a day and 1,000 a month puts a ceiling on cost."
-          }
+            "solution": "Limits are counted per device, with IP and service-wide caps kept as cost guards.",
+            "result": "Shared Wi-Fi users no longer block each other, and caps of 100 a day and 1,000 a month hold the cost ceiling."
+          },
+          "metrics": [
+            {
+              "value": "111",
+              "label": "automated feature and security tests passing (Vitest)"
+            },
+            {
+              "value": "100 a day",
+              "label": "service-wide cap on AI questions to limit cost"
+            },
+            {
+              "value": "3 days",
+              "label": "to build and ship the web app and VS Code extension solo"
+            }
+          ],
+          "moreTasks": [
+            "Situation search that takes a pasted error message, step-by-step guides for 8 situations, and 8 term comparisons with O/X quizzes, all explained through one \"group report\" analogy",
+            "Destructive commands carry a red warning and a second confirmation; commands and explanations sit in separate boxes to prevent copy mistakes",
+            "Extension security: GitHub tokens go only to the official server, and the terminal receives only the exact guided command, with Enter left to the user",
+            "Walked through every flow in a practice repo and fixed what tripped me up (silent-success notes, sample commit hashes, exiting vim)"
+          ]
         },
-        "github": "https://github.com/chuyejinn/git-navigator",
+        "github": "https://github.com/aejiing/git-navigator",
         "demo": "https://git-navigator-hazel.vercel.app",
         "video": {
           "src": "/videos/projects/git_navigator/promo.mp4",
@@ -499,12 +322,97 @@
         "keyFigure": "111",
         "keyLabel": "Automated feature and security tests passing (Vitest)"
       },
+      "hospin": {
+        "title": "HOSPIN",
+        "description": "A medical web service that recommends the right department based on symptoms and connects users to hospital reservations",
+        "role": "Sole backend developer",
+        "period": "2025.03 - 2025.11",
+        "teamSize": "2-person team · sole backend",
+        "tech": [
+          "Java 17",
+          "Spring Boot 3",
+          "JPA",
+          "MySQL",
+          "JWT",
+          "Swagger",
+          "AWS EC2",
+          "AWS RDS"
+        ],
+        "achievements": [
+          "Sole backend developer, from data design to AWS deployment",
+          "Traced the request flow through logs and removed a repeated DB lookup in the auth filter"
+        ],
+        "detail": {
+          "overview": "I owned the whole backend: data model, REST APIs, JWT login, reservations and AWS deployment.",
+          "tasks": [
+            "JWT login with BCrypt password hashing, and an approval step that blocks admins from logging in until approved",
+            "Creating, viewing, and canceling reservations, finding patients by name and phone or registering them if new",
+            "Rule-based department recommendations, with symptom-to-department links kept in a database table",
+            "Deployed the service on AWS EC2 and RDS"
+          ],
+          "problemSolving": {
+            "problem": "Login worked, but requests were blocked at the permission check and never reached reservations.",
+            "analysis": "I logged and followed each step from the authentication filter through the permission check to reservation handling. The token already carried the email and role, yet the filter fetched the user from the database again on every request.",
+            "solution": "The filter now relies only on the token, and reservations work from name and phone, separate from login.",
+            "result": "User DB lookups in the auth filter went from 1 to 0 per request, and reservations go through end to end."
+          },
+          "metrics": [
+            {
+              "value": "1 → 0",
+              "label": "user DB lookups by the auth filter, per request"
+            },
+            {
+              "value": "Solo backend",
+              "label": "in a 2-person team, from design to deployment"
+            },
+            {
+              "value": "9 months",
+              "label": "Mar–Nov 2025, deployed on AWS EC2·RDS"
+            }
+          ],
+          "moreTasks": [
+            "Creating, viewing, editing, and deleting medical records, plus doctor and department lookup",
+            "REST API design and Swagger documentation"
+          ]
+        },
+        "github": "https://github.com/aejiing/hospin-project",
+        "images": [
+          "/images/projects/hospin/reservation.png",
+          "/images/projects/hospin/recommend.png",
+          "/images/projects/hospin/swagger.png",
+          "/images/projects/hospin/recommend-api.png"
+        ],
+        "gallery": [
+          {
+            "src": "/images/projects/hospin/recommend.png",
+            "alt": "Service screen where choosing symptoms shows a recommended department and a booking button",
+            "caption": "Service screen · from recommendation to booking"
+          },
+          {
+            "src": "/images/projects/hospin/recommend-api.png",
+            "alt": "Swagger run of /ai/recommend sending a symptom list and receiving a recommended department",
+            "caption": "/ai/recommend · recommends a department from symptoms"
+          },
+          {
+            "src": "/images/projects/hospin/reservation.png",
+            "alt": "Online booking screen with a calendar for picking a visit time",
+            "caption": "Service screen · step-by-step online booking"
+          },
+          {
+            "src": "/images/projects/hospin/swagger.png",
+            "alt": "HOSPIN Swagger docs listing APIs by controller: reservations, medical records, auth, AI recommendation, admin",
+            "caption": "Swagger docs · REST APIs grouped by controller"
+          }
+        ],
+        "keyFigure": "1 → 0",
+        "keyLabel": "user DB lookups by the auth filter, per request"
+      },
       "busmate": {
         "title": "BUSMATE",
         "description": "A commute study AI agent (PWA): upload a lecture PDF and it plans listening and answer-by-ear quizzes around today's bus ride, your condition and the questions you got wrong",
         "role": "Planning (PM) · Deployment · Operations",
         "period": "2026.12.09 - 12.10 · 2 days",
-        "teamSize": "Team project · 2 people · AI pair programming",
+        "teamSize": "2 people · AI pair programming",
         "tech": [
           "React",
           "Vite PWA",
@@ -522,22 +430,38 @@
           "99 decisions recorded, server memory from over 2GB to about 180MB"
         ],
         "detail": {
-          "overview": "An app I planned for studying by ear on my intercity bus commute, without looking at the screen. Add a lecture PDF or a Notion page and it builds a listening and quiz plan sized to the ride.\n\nI owned planning, deployment and operations. Another trainee built the must-have features in 2 days (Dec 9 to 10) from my spec alone. I then took it back, added 8 features with an AI coding tool, and deployed it on Dec 15. The same day I used it on a real bus ride and added 2 more features it showed I needed.",
+          "overview": "I owned planning, deployment and operations. Another trainee built the must-have features from my spec; I then took over, added features and deployed it.",
           "tasks": [
             "Wrote the PRD and SPEC: feature IDs, priorities, acceptance criteria, screen flow",
             "Planned the lock screen quiz: answer without looking, using the media buttons (next is O, previous is X) or a single earbud tap",
-            "Chose a \"I'm on board\" button plus public bus positions instead of phone GPS",
-            "Added 10 features with an AI coding tool (8 such as tired mode, route registration and get-off and transfer alerts, plus 2 after riding with it)",
             "Two decisions from using it on the bus: import a Notion page as study material by its URL, and recalculate remaining time and the plan from the bus's speed today",
-            "Decided the fixes for 6 problems found by using the app myself",
             "Applied for and connected the public bus API, deployed on Railway and Vercel"
           ],
           "problemSolving": {
-            "problem": "On a free server, the deployed server kept shutting down.",
-            "analysis": "The cause was loading the textbook search model (over 2GB) into server memory.",
+            "problem": "On a free server, the textbook search model (over 2GB) kept shutting the server down.",
             "solution": "Instead of a paid plan, I decided to move textbook embeddings to an external API.",
-            "result": "Memory went from over 2GB to about 180MB, running within the free tier."
-          }
+            "result": "Memory went from over 2GB to about 180MB, so it runs within the free tier."
+          },
+          "metrics": [
+            {
+              "value": "2GB+ → 180MB",
+              "label": "server memory cut to fit a free tier (approx.)"
+            },
+            {
+              "value": "2 days",
+              "label": "for another developer to build the core from my spec alone"
+            },
+            {
+              "value": "10 features",
+              "label": "added afterwards with an AI coding tool"
+            }
+          ],
+          "moreTasks": [
+            "Chose a \"I'm on board\" button plus public bus positions instead of phone GPS",
+            "Added 10 features with an AI coding tool (8 such as tired mode, route registration and get-off and transfer alerts, plus 2 after riding with it)",
+            "Decided the fixes for 6 problems found by using the app myself",
+            "99 decisions recorded, each with a number and a reason"
+          ]
         },
         "gallery": [
           {
@@ -576,13 +500,89 @@
             "caption": "Service flow · from adding study material to getting off the bus"
           }
         ],
-        "keyFigure": "99",
-        "keyLabel": "Decisions recorded with a number and a reason",
-        "github": "https://github.com/chuyejinn/busmate"
+        "keyFigure": "2GB+ → 180MB",
+        "keyLabel": "server memory cut to fit a free tier (approx.)",
+        "github": "https://github.com/aejiing/busmate"
+      },
+      "olive_you": {
+        "title": "OLIVE YOU",
+        "description": "An AI beauty healthcare service that analyzes 7 days of skin logs, today's face photo, and the weather to recommend a personalized skincare routine and ingredients",
+        "role": "Skin, weather & routine modules · Mobile UI design",
+        "period": "2026.11 · 3 days",
+        "teamSize": "4-person team · AI Core Engineer AX course",
+        "tech": [
+          "Python",
+          "OpenAI API",
+          "Gradio",
+          "Open-Meteo API",
+          "REST API"
+        ],
+        "achievements": [
+          "Connected free-text location input to weather and air quality API calls with OpenAI Tool Calling",
+          "Routine decisions matched in all 10 weather conditions; passed personal-pattern integration checks"
+        ],
+        "detail": {
+          "overview": "I handled face photo analysis, weather lookup with LLM Tool Calling, the routine decision rules and the mobile UI design.",
+          "tasks": [
+            "Used OpenAI Tool Calling (gpt-4.1-mini) to turn a free-text location into coordinates and call the weather function",
+            "Integrated a skin analysis API (skinID) and wrote rules that turn 7 skin metrics into symptoms",
+            "Built routine decision logic combining symptoms, weather thresholds, and 7-day personal patterns, with reasons for each recommendation",
+            "Designed the mobile-responsive Gradio screens and applied the final UI (Home, Report, 7-Day Log, My Vanity)"
+          ],
+          "metrics": [
+            {
+              "value": "10/10",
+              "label": "weather-condition routine tests matched"
+            },
+            {
+              "value": "3 days",
+              "label": "for a 4-person team to build"
+            },
+            {
+              "value": "7 metrics",
+              "label": "from skin analysis turned into symptoms"
+            }
+          ],
+          "problemSolving": {
+            "problem": "Users type a location freely, but the weather API needs latitude and longitude.",
+            "solution": "OpenAI Tool Calling turns the place name into coordinates, and a strict function schema fixes the output format.",
+            "result": "A freely typed place name now leads to weather and air-quality data and on to a routine."
+          },
+          "moreTasks": [
+            "Locked model output to a well-formed function call with a strict function schema and forced tool choice",
+            "Integrated the Open-Meteo weather and air quality APIs (temperature, humidity, UV, fine dust)",
+            "Developed modules independently against a shared JSON contract and mock data, then connected them with integration tests"
+          ]
+        },
+        "github": "https://github.com/aejiing/olive_you",
+        "images": [
+          "/images/projects/olive_you/architecture.png",
+          "/images/projects/olive_you/user-flow.png",
+          "/images/projects/olive_you/app-screens-mobile.png"
+        ],
+        "keyFigure": "10/10",
+        "keyLabel": "Weather-condition routine tests matched",
+        "gallery": [
+          {
+            "src": "/images/projects/olive_you/architecture.png",
+            "alt": "OLIVE YOU system architecture: input, analyze, decide, output, with my parts — skin analysis, weather via Tool Calling, routine decision, mobile screens",
+            "caption": "System architecture · input → analyze → decide → output, orange = my parts"
+          },
+          {
+            "src": "/images/projects/olive_you/user-flow.png",
+            "alt": "OLIVE YOU user flow in five steps: photo and location input, skin and weather analysis, 7-day pattern analysis, routine decision, report",
+            "caption": "User flow · five steps from input to the daily report"
+          },
+          {
+            "src": "/images/projects/olive_you/app-screens-mobile.png",
+            "alt": "OLIVE YOU app on four phone screens: home skin environment, skin report, daily routine, 7-day log",
+            "caption": "App screens · home, skin report, daily routine, 7-day log"
+          }
+        ]
       }
     },
     "imageAlt": "{title} project screenshot {index}",
-    "subtitle": "One project where I owned the backend from design to deployment, one where I turned an LLM into a working feature, an AI service I planned and shipped on my own, and a service I specified, handed off for implementation and took to deployment.",
+    "subtitle": "Figures and my role come first. Select a project for the details.",
     "labels": {
       "period": "Period",
       "role": "Role",
@@ -605,33 +605,40 @@
         "description": "A personality-based recommendation web app I planned and built for visitors to a booth at the school festival",
         "role": "Planning · Development · Operation",
         "period": "2025.05",
-        "tech": [
-          "Spring Boot",
-          "Thymeleaf",
-          "JavaScript",
-          "Netlify"
-        ],
+        "tech": ["Spring Boot", "Thymeleaf", "JavaScript", "Netlify"],
         "features": [
           "Recommends one of 16 types from 8 festival-themed questions with 4 choices each",
-          "Shared via QR code, with 300+ participants during the festival"
+          "Shared via QR code, used by about 300 people at the festival (estimate)"
         ],
         "detail": {
-          "overview": "A personality-based recommendation web app that visitors to our school festival booth could open with a QR code and join right away.\n\nI handled everything myself, from planning and design to development, QR distribution, and on-site operation, and more than 300 people took part during the festival.\n\nLater I cleaned up the code: I separated the scoring logic from the page code and added regression tests and a static Netlify deployment.",
+          "overview": "I handled everything myself: planning, design, development, QR release and on-site operation.",
           "tasks": [
             "Built a personality test with 8 festival-themed questions and 4 choices each",
-            "Calculated one of 16 types from answer scores and built the result and compatibility screens",
             "Shared via QR code so visitors could open it on the spot",
-            "Separated the MBTI data and scoring logic from the page code",
             "Wrote regression tests for scoring, tie-breaking, and all 16 results (JUnit, Node)",
             "Set up a static Netlify deployment that serves the same pages without a Java server"
           ],
-          "achievements": [
-            "300+ participants via QR code during the festival",
-            "Owned the full process from planning to development, deployment, and operation"
+          "metrics": [
+            {
+              "value": "~300",
+              "label": "festival users (estimated from booth visitors)"
+            },
+            {
+              "value": "Solo",
+              "label": "planning, development, release and on-site operation"
+            },
+            {
+              "value": "16 types",
+              "label": "of results covered by regression tests"
+            }
+          ],
+          "moreTasks": [
+            "Calculated one of 16 types from answer scores and built the result and compatibility screens",
+            "Separated the MBTI data and scoring logic from the page code"
           ]
         },
         "images": [],
-        "github": "https://github.com/chuyejinn/festival-mbti-web"
+        "github": "https://github.com/aejiing/festival-mbti-web"
       }
     },
     "modal": {
@@ -641,8 +648,8 @@
       "achievements": "Results",
       "viewGithub": "View project on GitHub"
     },
-    "figure": "300+",
-    "figureLabel": "People who joined via QR during the festival",
+    "figure": "~300",
+    "figureLabel": "People who used it via QR at the festival (estimate)",
     "figureSource": "2025.05 school festival booth · QR"
   },
   "skills": {
@@ -651,52 +658,27 @@
     "categories": {
       "backend": {
         "title": "Backend",
-        "items": [
-          "Java 17",
-          "Spring Boot 3",
-          "JPA",
-          "Gradle"
-        ]
+        "items": ["Java 17", "Spring Boot 3", "JPA", "Gradle", "TypeScript"]
       },
       "database": {
         "title": "Database",
-        "items": [
-          "MySQL",
-          "H2"
-        ]
+        "items": ["MySQL", "Supabase (PostgreSQL)"]
       },
       "api": {
         "title": "API & Security",
-        "items": [
-          "REST API",
-          "JWT",
-          "Swagger"
-        ]
+        "items": ["REST API", "JWT", "Swagger"]
       },
       "ai": {
         "title": "AI & LLM",
-        "items": [
-          "OpenAI API",
-          "Tool Calling",
-          "Python",
-          "Gradio"
-        ]
+        "items": ["OpenAI API", "Tool Calling", "Python", "Gradio"]
       },
       "devops": {
         "title": "DevOps",
-        "items": [
-          "AWS EC2",
-          "AWS RDS",
-          "Docker"
-        ]
+        "items": ["AWS EC2", "AWS RDS", "Vercel", "GitHub Actions"]
       },
       "tools": {
         "title": "Tools",
-        "items": [
-          "Git",
-          "GitHub",
-          "IntelliJ IDEA"
-        ]
+        "items": ["Git", "GitHub", "Vitest", "IntelliJ IDEA"]
       }
     }
   },
@@ -756,12 +738,14 @@
   "contact": {
     "title": "Contact",
     "subtitle": "If you have any questions or would like to talk, feel free to reach out.",
-    "closing": "A backend developer who follows the whole flow and sees it through.",
+    "closing": "A developer who turns AI into services and sees them through.",
     "resume": "Download résumé",
     "emailLabel": "Email",
     "githubLabel": "GitHub",
     "email": "chuyejin403@gmail.com",
-    "github": "github.com/chuyejinn"
+    "github": "github.com/aejiing",
+    "blogLabel": "Tech blog",
+    "blog": "chuyejin0403.tistory.com"
   },
   "footer": {
     "copyright": "Yejin Chu. All rights reserved."
@@ -792,12 +776,7 @@
       "title": "Request flow, compared",
       "before": "Before",
       "after": "After",
-      "steps": [
-        "Auth filter",
-        "Token check",
-        "User DB lookup",
-        "Booking"
-      ],
+      "steps": ["Auth filter", "Token check", "User DB lookup", "Booking"],
       "duplicateIndex": 2,
       "removed": "The filter's user DB lookup removed",
       "note": "The request flow confirmed from code and logs."
@@ -818,12 +797,8 @@
       ]
     },
     "festival": {
-      "legend": "One dot = one participant (300+)",
-      "facts": [
-        "8 questions",
-        "4 choices each",
-        "16 types"
-      ]
+      "legend": "300 dots = about 300 users · estimated from booth visitors",
+      "facts": ["8 questions", "4 choices each", "16 types"]
     },
     "ot": {
       "title": "Freshman orientation",
@@ -835,6 +810,52 @@
     "lead": "Each strength comes with the work and the result that show it.",
     "tabsLabel": "Choose a strength",
     "items": [
+      {
+        "key": "llm",
+        "title": "LLM feature integration",
+        "sub": "OpenAI Tool Calling · Python",
+        "viz": "toolcall",
+        "vizCaption": "How free text becomes a function call · OLIVE YOU",
+        "figure": "4",
+        "figureLabel": "weather & air signals wired in via Tool Calling",
+        "evidence": [
+          {
+            "title": "Free-text locations",
+            "desc": "Turns any typed place name into coordinates and calls the weather function.",
+            "tag": "Tool Calling",
+            "target": "olive_you-tasks"
+          },
+          {
+            "title": "Fixed output format",
+            "desc": "A strict function schema and forced tool choice keep model output well-formed.",
+            "tag": "Function schema",
+            "target": "olive_you-tasks"
+          },
+          {
+            "title": "Skin metrics to symptoms",
+            "desc": "Rules that turn the skin API's 7 metrics into symptoms.",
+            "tag": "7 metrics",
+            "target": "olive_you-tests"
+          },
+          {
+            "title": "Routine decisions",
+            "desc": "Combines symptoms, weather and 7-day patterns into a routine with reasons.",
+            "tag": "10/10 matched",
+            "target": "olive_you-tests"
+          }
+        ],
+        "tool": {
+          "inputLabel": "User input",
+          "input": "Gangnam Station",
+          "model": "gpt-4.1-mini",
+          "callLabel": "Function call",
+          "call": "fetch_weather(lat, lon)",
+          "api": "Open-Meteo",
+          "data": ["Temperature", "Humidity", "UV", "Fine dust"],
+          "outputLabel": "Result",
+          "output": "Morning · day · night routine"
+        }
+      },
       {
         "key": "backend",
         "title": "Backend API design & deployment",
@@ -894,8 +915,8 @@
         "sub": "Logs · request tracing",
         "viz": "trace",
         "vizCaption": "The traced request flow · the dashed step was removed",
-        "figure": "Log tracing",
-        "figureLabel": "from the auth filter to a saved booking",
+        "figure": "1 → 0",
+        "figureLabel": "user DB lookups by the auth filter, per request",
         "evidence": [
           {
             "title": "Traced the flow",
@@ -917,64 +938,8 @@
           }
         ],
         "trace": {
-          "steps": [
-            "Auth filter",
-            "Token check",
-            "User DB lookup",
-            "Booking"
-          ],
+          "steps": ["Auth filter", "Token check", "User DB lookup", "Booking"],
           "removedIndex": 2
-        }
-      },
-      {
-        "key": "llm",
-        "title": "LLM feature integration",
-        "sub": "OpenAI Tool Calling · Python",
-        "viz": "toolcall",
-        "vizCaption": "How free text becomes a function call · OLIVE YOU",
-        "figure": "4",
-        "figureLabel": "weather & air signals wired in via Tool Calling",
-        "evidence": [
-          {
-            "title": "Free-text locations",
-            "desc": "Turns any typed place name into coordinates and calls the weather function.",
-            "tag": "Tool Calling",
-            "target": "olive_you-tasks"
-          },
-          {
-            "title": "Fixed output format",
-            "desc": "A strict function schema and forced tool choice keep model output well-formed.",
-            "tag": "Function schema",
-            "target": "olive_you-tasks"
-          },
-          {
-            "title": "Skin metrics to symptoms",
-            "desc": "Rules that turn the skin API's 7 metrics into symptoms.",
-            "tag": "7 metrics",
-            "target": "olive_you-tests"
-          },
-          {
-            "title": "Routine decisions",
-            "desc": "Combines symptoms, weather and 7-day patterns into a routine with reasons.",
-            "tag": "10/10 matched",
-            "target": "olive_you-tests"
-          }
-        ],
-        "tool": {
-          "inputLabel": "User input",
-          "input": "Gangnam Station",
-          "model": "gpt-4.1-mini",
-          "callLabel": "Function call",
-          "call": "fetch_weather(lat, lon)",
-          "api": "Open-Meteo",
-          "data": [
-            "Temperature",
-            "Humidity",
-            "UV",
-            "Fine dust"
-          ],
-          "outputLabel": "Result",
-          "output": "Morning · day · night routine"
         }
       },
       {
@@ -982,14 +947,14 @@
         "title": "Shipping to real users",
         "sub": "Planning · shipping · on-site operation",
         "viz": "dots",
-        "vizCaption": "One dot = one participant · festival web app",
-        "figure": "300+",
-        "figureLabel": "participants",
+        "vizCaption": "300 dots = about 300 users · estimated from booth visitors",
+        "figure": "~300",
+        "figureLabel": "festival users (estimate)",
         "evidence": [
           {
             "title": "Festival web app",
             "desc": "Planned, built, shipped by QR and ran it on site on my own.",
-            "tag": "300+ people",
+            "tag": "~300 (estimate)",
             "target": "festival-test"
           },
           {
