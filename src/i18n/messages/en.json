@@ -518,7 +518,7 @@
         "detail": {
           "overview": "I handled face photo analysis, weather lookup with LLM Tool Calling, the routine decision rules and the mobile UI design.",
           "tasks": [
-            "Used OpenAI Tool Calling (gpt-4.1-mini) to turn a free-text location into a weather and air-quality function call",
+            "Used OpenAI Tool Calling (gpt-4.1-mini) to estimate coordinates from a place name and call the weather and air-quality function",
             "Integrated a skin analysis API (skinID) and wrote rules that turn 7 skin metrics into symptoms",
             "Built routine decision logic combining symptoms, weather thresholds, and 7-day personal patterns, with reasons for each recommendation",
             "Designed the mobile-responsive Gradio screens and applied the final UI (Home, Report, 7-Day Log, My Vanity)"
@@ -538,13 +538,14 @@
             }
           ],
           "problemSolving": {
-            "problem": "Four people had three days to build separate modules and join them into one service.",
-            "solution": "We agreed on a shared JSON format first and each developed against mock data.",
-            "result": "My skin, weather and routine modules were connected with teammates' modules through integration tests."
+            "problem": "Users type a place freely, like \"Gangnam Station\", but the weather API needs latitude and longitude.",
+            "solution": "With OpenAI Tool Calling, the model estimates the coordinates and calls the weather function, with a strict schema fixing the format.",
+            "result": "A place name alone now leads to weather and air-quality data and on to a routine."
           },
           "moreTasks": [
             "Locked model output to a well-formed function call with a strict function schema and forced tool choice",
-            "Integrated the Open-Meteo weather and air quality APIs (temperature, humidity, UV, fine dust)"
+            "Integrated the Open-Meteo weather and air quality APIs (temperature, humidity, UV, fine dust)",
+            "Developed modules independently against a shared JSON contract and mock data, then connected them with integration tests"
           ]
         },
         "github": "https://github.com/aejiing/olive_you",
@@ -814,7 +815,7 @@
         "evidence": [
           {
             "title": "Free-text locations",
-            "desc": "Calls the weather function from any typed place name.",
+            "desc": "The model estimates coordinates from any typed place name and calls the weather function.",
             "tag": "Tool Calling",
             "target": "olive_you-tasks"
           },
