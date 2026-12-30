@@ -64,9 +64,9 @@
         "target": "hospin"
       },
       {
-        "value": "2GB+ → 180MB",
-        "label": "server memory (approx.)",
-        "detail": "BUSMATE",
+        "value": "2 days",
+        "label": "to build the core from my spec alone",
+        "detail": "BUSMATE · built by another developer",
         "target": "busmate"
       },
       {
@@ -427,7 +427,7 @@
         ],
         "achievements": [
           "Must-have features built by another developer in 2 days from my spec alone",
-          "99 decisions recorded, server memory from over 2GB to about 180MB"
+          "10 features added through my own use, 99 decisions recorded"
         ],
         "detail": {
           "overview": "I owned planning, deployment and operations. Another trainee built the must-have features from my spec; I then took over, added features and deployed it.",
@@ -438,15 +438,11 @@
             "Applied for and connected the public bus API, deployed on Railway and Vercel"
           ],
           "problemSolving": {
-            "problem": "On a free server, the textbook search model (over 2GB) kept shutting the server down.",
+            "problem": "On a free server, the server kept running out of memory and shutting down right after loading the textbook search model.",
             "solution": "Instead of a paid plan, I decided to move textbook embeddings to an external API.",
-            "result": "Memory went from over 2GB to about 180MB, so it runs within the free tier."
+            "result": "The server no longer has to load a large model, so I deployed it without a paid plan."
           },
           "metrics": [
-            {
-              "value": "2GB+ → 180MB",
-              "label": "server memory cut to fit a free tier (approx.)"
-            },
             {
               "value": "2 days",
               "label": "for another developer to build the core from my spec alone"
@@ -454,12 +450,15 @@
             {
               "value": "10 features",
               "label": "added afterwards with an AI coding tool"
+            },
+            {
+              "value": "6 fixes",
+              "label": "for problems I found by using it, with the direction decided by me"
             }
           ],
           "moreTasks": [
             "Chose a \"I'm on board\" button plus public bus positions instead of phone GPS",
             "Added 10 features with an AI coding tool (8 such as tired mode, route registration and get-off and transfer alerts, plus 2 after riding with it)",
-            "Decided the fixes for 6 problems found by using the app myself",
             "99 decisions recorded, each with a number and a reason"
           ]
         },
@@ -485,11 +484,6 @@
             "caption": "Lock screen quiz · next track is O, previous is X, or one earbud tap (design mock)"
           },
           {
-            "src": "/images/projects/busmate/numbers-v2.png",
-            "alt": "BUSMATE in numbers (labels in Korean). Built in 2 days from the spec alone, 10 added features, 6 problems fixed, 99 decisions recorded, server memory from over 2GB to 180MB; planning, finishing and deployment by me, must-have implementation by one developer",
-            "caption": "In numbers · 2 days, 10 features, 6 fixes, 99 decisions, 2GB → 180MB"
-          },
-          {
             "src": "/images/projects/busmate/architecture-v2.png",
             "alt": "BUSMATE architecture (labels in Korean). An iPhone home screen web app talks to a React frontend on Vercel and a FastAPI server on Railway, which calls Notion, OpenAI and the public bus API. API keys stay on the server",
             "caption": "Architecture · frontend on Vercel, server on Railway, API keys only on the server"
@@ -500,8 +494,8 @@
             "caption": "Service flow · from adding study material to getting off the bus"
           }
         ],
-        "keyFigure": "2GB+ → 180MB",
-        "keyLabel": "server memory cut to fit a free tier (approx.)",
+        "keyFigure": "2 days",
+        "keyLabel": "for another developer to build the core from my spec alone",
         "github": "https://github.com/aejiing/busmate"
       },
       "olive_you": {
@@ -524,7 +518,7 @@
         "detail": {
           "overview": "I handled face photo analysis, weather lookup with LLM Tool Calling, the routine decision rules and the mobile UI design.",
           "tasks": [
-            "Used OpenAI Tool Calling (gpt-4.1-mini) to turn a free-text location into coordinates and call the weather function",
+            "Used OpenAI Tool Calling (gpt-4.1-mini) to turn a free-text location into a weather and air-quality function call",
             "Integrated a skin analysis API (skinID) and wrote rules that turn 7 skin metrics into symptoms",
             "Built routine decision logic combining symptoms, weather thresholds, and 7-day personal patterns, with reasons for each recommendation",
             "Designed the mobile-responsive Gradio screens and applied the final UI (Home, Report, 7-Day Log, My Vanity)"
@@ -544,14 +538,13 @@
             }
           ],
           "problemSolving": {
-            "problem": "Users type a location freely, but the weather API needs latitude and longitude.",
-            "solution": "OpenAI Tool Calling turns the place name into coordinates, and a strict function schema fixes the output format.",
-            "result": "A freely typed place name now leads to weather and air-quality data and on to a routine."
+            "problem": "Four people had three days to build separate modules and join them into one service.",
+            "solution": "We agreed on a shared JSON format first and each developed against mock data.",
+            "result": "My skin, weather and routine modules were connected with teammates' modules through integration tests."
           },
           "moreTasks": [
             "Locked model output to a well-formed function call with a strict function schema and forced tool choice",
-            "Integrated the Open-Meteo weather and air quality APIs (temperature, humidity, UV, fine dust)",
-            "Developed modules independently against a shared JSON contract and mock data, then connected them with integration tests"
+            "Integrated the Open-Meteo weather and air quality APIs (temperature, humidity, UV, fine dust)"
           ]
         },
         "github": "https://github.com/aejiing/olive_you",
@@ -821,7 +814,7 @@
         "evidence": [
           {
             "title": "Free-text locations",
-            "desc": "Turns any typed place name into coordinates and calls the weather function.",
+            "desc": "Calls the weather function from any typed place name.",
             "tag": "Tool Calling",
             "target": "olive_you-tasks"
           },
