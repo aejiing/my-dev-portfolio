@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { ResumeButton } from '@/components/common/resume-button';
-import { EMAIL, GITHUB_URL } from '@/lib/site';
+import { BLOG_URL, EMAIL, GITHUB_URL } from '@/lib/site';
 
 export function Contact() {
   const t = useTranslations('contact');
@@ -35,6 +35,15 @@ export function Contact() {
           >
             <span>{t('githubLabel')}</span>
             <strong className='textlink'>{t('github')}</strong>
+          </a>
+          <a
+            className='closing__link'
+            href={BLOG_URL}
+            target='_blank'
+            rel='noopener noreferrer'
+          >
+            <span>{t('blogLabel')}</span>
+            <strong className='textlink'>{t('blog')}</strong>
           </a>
         </div>
       </div>

@@ -1,20 +1,18 @@
 import { useTranslations } from 'next-intl';
 import { Check } from 'lucide-react';
 
-/** OLIVE YOU: 10 weather-condition routine tests, each cell checks off in turn. */
+/** OLIVE YOU: 10 weather-condition routine tests from skin/test_routine.py, each cell checks off in turn. */
 export function TestBoard({
-  total = 10,
-  passed = 10,
   compact = false,
   revealed = false,
 }: {
-  total?: number;
-  passed?: number;
   compact?: boolean;
   /** true inside the dialog, which mounts after the page observer has run */
   revealed?: boolean;
 }) {
   const t = useTranslations('viz.tests');
+  const cells = t.raw('cells') as { name: string; value: string }[];
+  const total = cells.length;
 
   return (
     <div
@@ -23,24 +21,24 @@ export function TestBoard({
     >
       <ol
         className='tests__grid'
-        aria-label={`${t('title')} · ${t('passed', { passed, total })}`}
+        aria-label={`${t('title')} · ${t('passed', { passed: total, total })}`}
       >
-        {Array.from({ length: total }, (_, i) => (
+        {cells.map((cell, i) => (
           <li
-            key={i}
-            className={`tests__cell${i < passed ? ' is-pass' : ''}`}
+            key={cell.name}
+            className='tests__cell is-pass'
             style={{ '--i': i } as React.CSSProperties}
           >
             <Check aria-hidden />
             {!compact && (
-              <span className='tests__label'>{t('cell', { n: i + 1 })}</span>
+              <span className='tests__label'>
+                {cell.name}
+                <small>{cell.value}</small>
+              </span>
             )}
           </li>
         ))}
       </ol>
-      {!compact && (
-        <p className='tests__summary'>{t('passed', { passed, total })}</p>
-      )}
     </div>
   );
 }

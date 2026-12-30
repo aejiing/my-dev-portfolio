@@ -1,16 +1,22 @@
 import { useTranslations } from 'next-intl';
 import { ResumeButton } from '@/components/common/resume-button';
-import { ArrowDown } from 'lucide-react';
 import { EmailButton } from '@/components/common/email-button';
-import { GITHUB_URL } from '@/lib/site';
+import { BLOG_URL, GITHUB_URL } from '@/lib/site';
+
+type HeroStat = {
+  value: string;
+  label: string;
+  detail: string;
+  target: string;
+};
 
 /**
  * Who she is, in one screen: name and role on the left, what she does and the
- * actions on the right. The proof lives in the strengths section right below.
+ * actions on the right, then four figures that each open their project.
  */
 export function Hero() {
   const t = useTranslations('hero');
-  const nav = useTranslations('nav');
+  const stats = t.raw('stats') as HeroStat[];
   const [rolePrefix, roleSuffix] = t('role').split('×');
 
   return (
@@ -29,6 +35,9 @@ export function Hero() {
         <div className='hero__side'>
           <p className='hero__desc rise rise--3'>{t('description')}</p>
           <div className='hero__actions rise rise--4'>
+            <a className='btn' href='#projects'>
+              {t('viewProjects')}
+            </a>
             <ResumeButton className='btn'>
               {t('downloadResume')}
               <small>PDF</small>
@@ -42,15 +51,30 @@ export function Hero() {
               >
                 {t('viewGithub')}
               </a>
+              <a
+                className='textlink'
+                href={BLOG_URL}
+                target='_blank'
+                rel='noopener noreferrer'
+              >
+                {t('viewBlog')}
+              </a>
               <EmailButton label={t('sendEmail')} />
             </span>
           </div>
         </div>
 
-        <a className='hero__next rise rise--4' href='#capabilities'>
-          {nav('capabilities')}
-          <ArrowDown aria-hidden />
-        </a>
+        <ul className='hero__stats rise rise--4' aria-label={t('statsLabel')}>
+          {stats.map((stat) => (
+            <li key={stat.target}>
+              <a href={`#${stat.target}`} aria-haspopup='dialog'>
+                <strong>{stat.value}</strong>
+                <span>{stat.label}</span>
+                <small>{stat.detail}</small>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

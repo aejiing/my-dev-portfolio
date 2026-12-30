@@ -1,4 +1,5 @@
 import type koMessages from '@/i18n/messages/ko.json';
+import { BLOG_URL, EMAIL, GITHUB_URL } from '@/lib/site';
 import {
   ann,
   bold,
@@ -26,8 +27,9 @@ import {
 export type Messages = typeof koMessages;
 
 export const LINKS = {
-  github: 'https://github.com/chuyejinn',
-  email: 'chuyejin403@gmail.com',
+  github: GITHUB_URL,
+  blog: BLOG_URL,
+  email: EMAIL,
 };
 
 const blank: CodeLine = [];
@@ -52,6 +54,7 @@ function readme(m: Messages): CodeLine[] {
       str(LINKS.github, LINKS.github),
       p(')'),
     ],
+    [p('- '), p('['), t('Blog'), p(']('), str(LINKS.blog, LINKS.blog), p(')')],
     [
       p('- '),
       p('['),
@@ -196,10 +199,10 @@ function projects(m: Messages): CodeLine[] {
     const detail = item.detail as {
       overview: string;
       tasks: string[];
-      problemSolving?: Record<
-        'problem' | 'analysis' | 'solution' | 'result',
-        string
-      >;
+      moreTasks: string[];
+      problemSolving?: Record<'problem' | 'solution' | 'result', string> & {
+        analysis?: string;
+      };
     };
     const github = 'github' in item ? (item.github as string) : undefined;
     lines.push(
@@ -257,7 +260,7 @@ function projects(m: Messages): CodeLine[] {
         ]),
       blank,
       [ind(4), com(`// ${pr.modal.tasks}`)],
-      ...javaStringList('TASKS', detail.tasks),
+      ...javaStringList('TASKS', [...detail.tasks, ...detail.moreTasks]),
       blank,
       [ind(4), com(`// ${pr.modal.achievements}`)],
       ...javaStringList('RESULTS', item.achievements)
@@ -277,7 +280,14 @@ function projects(m: Messages): CodeLine[] {
           p('() {'),
         ],
         [ind(8), com(`// ${pr.modal.problem}: ${ps.problem}`)],
-        [ind(8), com(`// ${pr.modal.analysis}: ${ps.analysis}`)],
+        ...(ps.analysis
+          ? [
+              [
+                ind(8),
+                com(`// ${pr.modal.analysis}: ${ps.analysis}`),
+              ] as CodeLine,
+            ]
+          : []),
         [ind(8), com(`// ${pr.modal.solution}: ${ps.solution}`)],
         [
           ind(8),
@@ -328,7 +338,9 @@ function sideProjects(m: Messages): CodeLine[] {
       [ind(4), p('],')],
       [ind(4), com(`// ${sp.modal.tasks}`)],
       [ind(4), prop('tasks'), p(': [')],
-      ...item.detail.tasks.map((x): CodeLine => [ind(6), str(q1(x)), p(',')]),
+      ...[...item.detail.tasks, ...item.detail.moreTasks].map(
+        (x): CodeLine => [ind(6), str(q1(x)), p(',')]
+      ),
       [ind(4), p('],')],
       [ind(2), p('},')]
     );
@@ -460,6 +472,7 @@ function contact(m: Messages): CodeLine[] {
     blank,
     [v('EMAIL'), p('='), str(q2(LINKS.email), `mailto:${LINKS.email}`)],
     [v('GITHUB'), p('='), str(q2(LINKS.github), LINKS.github)],
+    [v('BLOG'), p('='), str(q2(LINKS.blog), LINKS.blog)],
     blank,
     [fn('contact'), p('() {')],
     [ind(2), fn('echo'), t(' '), str('"Email  → '), v('$EMAIL'), str('"')],

@@ -12,7 +12,7 @@ type ProjectRow = {
   keyLabel: string;
 };
 
-const KEYS = ['hospin', 'olive_you', 'git_navigator', 'busmate'] as const;
+const KEYS = ['git_navigator', 'hospin', 'busmate', 'olive_you'] as const;
 
 export function Projects() {
   const t = useTranslations('projects');
@@ -37,7 +37,9 @@ export function Projects() {
                 className='proj'
                 data-reveal
                 style={
-                  { '--reveal-delay': `${index * 120}ms` } as React.CSSProperties
+                  {
+                    '--reveal-delay': `${index * 120}ms`,
+                  } as React.CSSProperties
                 }
               >
                 <a
@@ -46,19 +48,19 @@ export function Projects() {
                   aria-haspopup='dialog'
                 >
                   <h3 className='proj__title'>{project.title}</h3>
+                  <span className='proj__key'>
+                    {key === 'olive_you' && <TestBoard compact />}
+                    <span className='proj__figure'>{project.keyFigure}</span>
+                    <span className='proj__figure-label'>
+                      {project.keyLabel}
+                    </span>
+                  </span>
                   <span className='proj__body'>
                     <span className='proj__desc'>{project.description}</span>
                     <span className='proj__meta'>
                       <span>{project.period}</span>
                       <span>{project.role}</span>
                       <span>{project.teamSize}</span>
-                    </span>
-                  </span>
-                  <span className='proj__key'>
-                    {key === 'olive_you' && <TestBoard compact />}
-                    <span className='proj__figure'>{project.keyFigure}</span>
-                    <span className='proj__figure-label'>
-                      {project.keyLabel}
                     </span>
                     <span className='proj__cta'>
                       {t('viewMore')}

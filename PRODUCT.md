@@ -17,11 +17,11 @@ The site has to work for both readers: a fast skim and a deep read.
 
 ## Product Purpose
 
-This is the personal portfolio of Yejin Chu (추예진), an entry-level backend developer who also connects LLMs to real service features (role label: "Backend Developer × LLM"). It exists to win interviews for backend roles. It succeeds when a reader leaves convinced that she can take a service from design to a running deployment, and has a clear reason to open the resume, the GitHub profile, or reach out.
+This is the personal portfolio of Yejin Chu (추예진), an entry-level backend developer who also connects LLMs to real service features (role label: "AI Service Developer × Backend"). It exists to win interviews for AI service developer roles. It succeeds when a reader leaves convinced that she can take a service from design to a running deployment, and has a clear reason to open the resume, the GitHub profile, or reach out.
 
 ## Positioning
 
-The lead message is **end-to-end delivery experience**. On HOSPIN, she owned the backend alone: data model, 19 REST APIs, JWT role-based auth for patients, doctors, and hospital admins, booking and records, and deployment on AWS EC2/RDS. She then traced the request flow and cut auth processing time from 0.7s to 0.5s (about 30%).
+The lead message is **end-to-end delivery experience**. On HOSPIN, she owned the backend alone: data model, REST APIs, JWT login with admin approval, booking and records, rule-based department recommendation, and deployment on AWS EC2/RDS. She then traced the request flow through logs and removed a user DB lookup the auth filter repeated on every request.
 
 Three supporting threads:
 
@@ -47,15 +47,15 @@ Three supporting threads:
 
 ## Brand Commitments
 
-- **Name:** 추예진 / Yejin Chu. **Role label:** "Backend Developer".
+- **Name:** 추예진 / Yejin Chu. **Role label:** "AI Service Developer × Backend".
 - **Voice:** plain, factual Korean with a polite declarative tone (~합니다). Claims are concrete and measurable, never inflated.
 - **Tagline in use:** "서비스의 전체 흐름을 이해하고, 문제의 원인을 찾아 개선하는 백엔드 개발자".
 
 ## Evidence on Hand
 
-- **HOSPIN** (2025.03–2025.11, team project, backend owner): 19 APIs, auth time 0.7s → 0.5s. Screenshots are in `public/images/projects/hospin/` (`recommend.png`, `recommend-api.png`, `reservation.png`, `swagger.png`).
-- **OLIVE YOU** (2026.11, 3 days, 4-person team): service-flow diagram and app screens in `public/images/projects/olive_you/`; repo https://github.com/chuyejinn/olive_you.
-- **Festival personality-type web service** (2025.05; later refactored with Spring Boot and regression tests): she planned, built, and ran it herself, distributed it by QR code at the school festival, and drew 300+ participants. No screenshots exist yet.
+- **HOSPIN** (2025.03–2025.11, team project, backend owner): sole backend, design to deployment; repeated auth-filter DB lookup removed. Screenshots are in `public/images/projects/hospin/` (`recommend.png`, `recommend-api.png`, `reservation.png`, `swagger.png`).
+- **OLIVE YOU** (2026.11, 3 days, 4-person team): service-flow diagram and app screens in `public/images/projects/olive_you/`; repo https://github.com/aejiing/olive_you.
+- **Festival personality-type web service** (2025.05; later refactored with Spring Boot and regression tests): she planned, built, and ran it herself, distributed it by QR code at the school festival, and drew about 300 users (an estimate from booth visitors, not a log count). No screenshots exist yet.
 - **Engineering college student council** (the school name is intentionally not shown on the site) (2022–2025, 차장 → 국장 → 부회장 → 회장): ran a 3-day freshman orientation for about 320 people and events with 15–20 clubs, and handled budgets and settlement reports.
 - **Education:** ICT융합공학부, 2022.03–2026.02, graduated. The school name is intentionally omitted on the site.
 - **Resume:** `public/resume/yejin-chu-resume.pdf`.

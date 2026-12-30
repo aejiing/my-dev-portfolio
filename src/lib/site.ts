@@ -1,7 +1,8 @@
 export const RESUME_PATH = '/resume/yejin-chu-resume.pdf';
-/** No PDF is published yet: the buttons show a notice instead. Add the file at RESUME_PATH and set this to true. */
+/** No PDF is published yet, so the buttons are hidden. Add the file at RESUME_PATH and set this to true. */
 export const RESUME_AVAILABLE = false;
-export const GITHUB_URL = 'https://github.com/chuyejinn';
+export const GITHUB_URL = 'https://github.com/aejiing';
+export const BLOG_URL = 'https://chuyejin0403.tistory.com/';
 export const EMAIL = 'chuyejin403@gmail.com';
 
 /** Project keys that open in the detail dialog via the URL hash (#key or #key-section). */

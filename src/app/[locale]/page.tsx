@@ -27,10 +27,10 @@ export default async function HomePage({ params }: Props) {
       <main id='main'>
         <Hero />
         <Ticker />
-        <Capabilities />
-        <Approach />
         <Projects />
         <PersonalProjects />
+        <Capabilities />
+        <Approach />
         <Experience />
         <SkillsEducation />
         <Contact />
