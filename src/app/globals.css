@@ -2818,11 +2818,12 @@ html:not(.js) .tests .tests__cell.is-pass svg {
   border-color: var(--field);
 }
 
-.tests__summary {
-  margin-top: 12px;
-  font-size: clamp(1.5rem, 2.6vw, 2rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
+.tests__label small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-soft);
 }
 
 .tests--compact .tests__grid {
@@ -2861,12 +2862,8 @@ html:not(.js) .tests .tests__cell.is-pass svg {
 
 @media (max-width: 560px) {
   .tests:not(.tests--compact) .tests__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
-  }
-  .tests:not(.tests--compact) .tests__cell {
-    padding: 8px 6px;
-    align-items: center;
-    font-size: 0.6875rem;
   }
 }
 

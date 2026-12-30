@@ -777,7 +777,6 @@
     },
     "tests": {
       "title": "Routine decision tests by weather condition",
-      "cell": "Condition {n}",
       "passed": "{passed}/{total} matched",
       "metricsTitle": "7 metrics read from the face photo",
       "metrics": [
@@ -788,6 +787,48 @@
         "Blemishes",
         "Hydration",
         "Pigmentation"
+      ],
+      "cells": [
+        {
+          "name": "Ordinary day",
+          "value": "50% RH · UV 3"
+        },
+        {
+          "name": "Dry",
+          "value": "28% RH"
+        },
+        {
+          "name": "High UV",
+          "value": "UV 7"
+        },
+        {
+          "name": "High fine dust",
+          "value": "PM10 90"
+        },
+        {
+          "name": "Cold",
+          "value": "3°C"
+        },
+        {
+          "name": "Dry + high UV",
+          "value": "28% RH · UV 7"
+        },
+        {
+          "name": "Dry + fine dust",
+          "value": "28% RH · PM10 90"
+        },
+        {
+          "name": "High UV + fine dust",
+          "value": "UV 7 · PM10 90"
+        },
+        {
+          "name": "All at once",
+          "value": "3°C · 28% · UV 7 · PM10 90"
+        },
+        {
+          "name": "Threshold values",
+          "value": "5°C · 35% · UV 6 · PM10 81"
+        }
       ]
     },
     "festival": {

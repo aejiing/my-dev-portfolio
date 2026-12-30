@@ -279,7 +279,7 @@ The orange panel in the hero's right six columns, 10px corners. A head (title pl
 One dot is one person. A grid of 9px round dots (8px with 4px gaps in the wide variant) in Hairline, which fill orange one after another (5ms per dot, 420ms each, growing from 40% scale) when the field scrolls into view; the legend sits beneath as a source tag. Used for the 300-person festival under the side project and the 320-person OT beside its count.
 
 ### Test Board (signature)
-Ten weather-condition tests as a five-column grid of 6px-radius cells outlined in Hairline, each with a circular check badge and a label in Soft Ink. On reveal each passed cell checks off in turn (90ms stagger): outline and badge fill orange, label turns Ink. A figure-scale summary ("10/10") sits beneath. The compact variant is a single row of ten 16px check badges, right-aligned above the key figure in the project row. Resting, reduced-motion and no-script states show the checks filled.
+Ten weather-condition tests as a five-column grid of 6px-radius cells outlined in Hairline, each with a circular check badge and a label: the condition name with its test values beneath in Soft Ink (two columns on phones). On reveal each passed cell checks off in turn (90ms stagger): outline and badge fill orange, label turns Ink. The compact variant is a single row of ten 16px check badges, right-aligned above the key figure in the project row. Resting, reduced-motion and no-script states show the checks filled.
 
 ### Before/After Compare (signature)
 A 6px-radius Hairline panel, 24px padding: title and segmented control on one line, the traced request steps as step chips, then a polite live line naming the removed step. After: the removed chip collapses. A source tag says where the flow comes from.
